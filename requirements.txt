@@ -1,0 +1,5 @@
+selenium==4.27.1
+pytest==8.3.4
+allure-pytest==2.13.5
+Faker==33.1.0
+flake8==7.1.1
